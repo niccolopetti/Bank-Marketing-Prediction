@@ -1,5 +1,5 @@
 # Predicting Telemarketing outcome on Bank Marketing Dataset
-
+[![nbviewer](https://img.shields.io/badge/nbviewer-view-orange)](https://nbviewer.org/github/niccolopetti/Bank-Marketing-Prediction/tree/executed-notebooks/notebooks/)
 ## Overview
 This project focuses on machine learning techniques applied to a dataset related to banking. The goal is to explore the dataset, train various models, and evaluate their performance. This project was developed for the Machine Learning exam of the Master's Degree in Computer Science (AI path) at University of Bari Aldo Moro.
 
@@ -61,6 +61,9 @@ A GitHub Actions workflow runs when files under `notebooks/` change. It:
 - pushes the executed notebooks to a separate branch `executed-notebooks`
 
 You can check results by switching to the `executed-notebooks` branch on GitHub. To customize the target branch, edit `EXECUTED_BRANCH` in `.github/workflows/execute-notebooks.yml`.
+
+## View the notebooks
+Static render (read-only): [View on nbviewer](https://nbviewer.org/github/niccolopetti/Bank-Marketing-Prediction/tree/executed-notebooks/notebooks/)
 
 ## License
 This project is licensed under the MIT License.
